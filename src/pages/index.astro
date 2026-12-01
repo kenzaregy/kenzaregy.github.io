@@ -5,13 +5,9 @@ import site from '../data/site.json';
 import { getProjects } from '../lib/url';
 
 const projects = await getProjects();
-const ordered = [
-  ...projects.filter((p) => p.data.featured),
-  ...projects.filter((p) => !p.data.featured),
-];
 ---
 
 <Base>
   <h1 class="visually-hidden">{site.name} – Mes réalisations</h1>
-  <ProjectGrid projects={ordered} />
+  <ProjectGrid projects={projects} />
 </Base>

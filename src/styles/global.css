@@ -269,6 +269,27 @@ body.no-scroll {
   margin-bottom: var(--gutter);
 }
 
+.project-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter);
+  margin-top: var(--gutter);
+}
+
+.project-gallery figure {
+  margin: 0;
+}
+
+.project-gallery img {
+  width: 100%;
+}
+
+.project-gallery figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .prose {
   max-width: 100%;
   margin: 4vw auto 0;

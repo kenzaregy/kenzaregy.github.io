@@ -27,7 +27,7 @@ IF EXIST "%PROJECT_ROOT_FOLDER%\venv\Scripts\activate.bat" (
 )
 
 echo checking python packages...
-python -m pip install -r "%PROJECT_ROOT_FOLDER%\requirements.txt" --disable-pip-version-check -q --index-url https://pypi.org/simple
+@REM  python -m pip install -r "%PROJECT_ROOT_FOLDER%\requirements.txt" --disable-pip-version-check -q --index-url https://pypi.org/simple
 
 REM ------------------------------------------------------------
 REM Set environment variables

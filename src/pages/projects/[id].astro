@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { getProjects, url, formatDate } from '../../lib/url';
+import { getProjects, url } from '../../lib/url';
 
 export async function getStaticPaths() {
   const projects = await getProjects();
@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 }
 
 const { project, prev, next } = Astro.props;
-const { title, description, date, cover, tags } = project.data;
+const { title, description, client, cover, images, links } = project.data;
 const { Content } = await render(project);
 ---
 
@@ -25,20 +25,26 @@ const { Content } = await render(project);
     <header class="project-header">
       <h1>{title}</h1>
       {description && <p class="lead">{description}</p>}
-      {date && <p class="date">{date}</p>}
-      <!-- <p class="meta">
-        <span>{date}</span>
-        <time datetime={date.toISOString()}>{formatDate(date)}</time>
-        {tags.length > 0 && <span> — {tags.join(', ')}</span>}
-      </p> -->
-      <!-- {(link || repo) && (
+      {client && <p class="meta">{client}</p>}
+      {links.length > 0 && (
         <p class="links">
-          {link && <a href={link} target="_blank" rel="noopener">Voir le projet</a>}
-          {repo && <a href={repo} target="_blank" rel="noopener">Code source</a>}
+          {links.map((item) => (
+            <a href={item.url} target="_blank" rel="noopener">{item.name}</a>
+          ))}
         </p>
-      )} -->
+      )}
     </header>
     {cover && <img class="cover" src={url(cover)} alt={title} />}
+    {images.length > 0 && (
+      <div class="project-gallery">
+        {images.map((item) => (
+          <figure>
+            <img src={url(item.image)} alt={item.title ?? title} loading="lazy" />
+            {item.title && <figcaption>{item.title}</figcaption>}
+          </figure>
+        ))}
+      </div>
+    )}
     <div class="prose">
       <Content />
     </div>

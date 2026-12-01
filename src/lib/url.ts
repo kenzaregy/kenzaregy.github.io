@@ -9,12 +9,8 @@ export function url(path = '/'): string {
   return `${base}/${path.replace(/^\//, '')}`;
 }
 
-/** Published projects, newest first. */
+/** Published projects, sorted by title. */
 export async function getProjects() {
   const projects = await getCollection('projects', ({ data }) => !data.draft);
-  return projects.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-}
-
-export function formatDate(date: Date): string {
-  return date.toLocaleDateString('fr-FR', { year: 'numeric', month: 'long' });
+  return projects.sort((a, b) => a.data.title.localeCompare(b.data.title, 'fr'));
 }

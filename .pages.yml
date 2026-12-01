@@ -9,11 +9,11 @@ content:
     path: src/content/projects
     filename: "{primary}.md"
     view:
-      fields: [title, date, featured, draft]
-      sort: [date, title]
+      fields: [title, client, draft]
+      sort: [client, title]
       default:
-        sort: date
-        order: desc
+        sort: client
+        order: asc
     fields:
       - name: title
         label: Titre
@@ -22,27 +22,46 @@ content:
       - name: description
         label: Description courte
         type: text
-      - name: date
-        label: Date
-        type: string
-        required: true
+      - name: client
+        label: Client
+        type: reference
+        options:
+          collection: clients
+          value: "{fields.name}"
+          label: "{fields.name}"
+          search: name
       - name: cover
         label: Image de couverture
         type: image
+      - name: images
+        label: Images
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Image
+            type: image
+            required: true
+          - name: title
+            label: Titre
+            type: string
       - name: tags
         label: Tags
         type: string
         list: true
-      - name: link
-        label: Lien du projet
-        type: string
-      - name: repo
-        label: Lien du code source
-        type: string
-      - name: featured
-        label: À la une (page d'accueil)
-        type: boolean
-        default: false
+      - name: links
+        label: Liens
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Nom
+            type: string
+            required: true
+          - name: url
+            label: URL
+            type: string
+            required: true
       - name: draft
         label: Brouillon (masqué)
         type: boolean
@@ -50,6 +69,27 @@ content:
       - name: body
         label: Contenu
         type: rich-text
+
+  - name: clients
+    label: Clients
+    type: collection
+    path: src/content/clients
+    format: json
+    filename: "{primary}.json"
+    view:
+      fields: [name, description]
+      primary: name
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nom
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
 
   - name: settings
     label: Paramètres du site
@@ -86,14 +126,6 @@ content:
       - name: phone
         label: Téléphone
         type: string
-      - name: socials
-        label: Réseaux sociaux
-        type: object
-        list: true
-        fields:
-          - name: label
-            label: Nom
-            type: string
-          - name: url
-            label: URL
-            type: string
+      - name: linkedIn
+        label: LinkedIn
+        type: string

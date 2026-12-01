@@ -13,16 +13,30 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string(),
     description: optionalString,
-    date: z.string(),
+    client: optionalString,
     cover: optionalString,
+    images: z
+      .array(
+        z.object({
+          image: z.string(),
+          title: optionalString,
+        }),
+      )
+      .nullish()
+      .transform((v) => (v ?? []).filter((item) => Boolean(item.image))),
     tags: z
       .array(z.string())
       .nullish()
       .transform((v) => (v ?? []).filter(Boolean)),
-    featured: z
-      .boolean()
+    links: z
+      .array(
+        z.object({
+          name: z.string(),
+          url: z.string(),
+        }),
+      )
       .nullish()
-      .transform((v) => v ?? false),
+      .transform((v) => (v ?? []).filter((item) => Boolean(item.name && item.url))),
     draft: z
       .boolean()
       .nullish()
@@ -30,4 +44,12 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { projects };
+const clients = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/clients' }),
+  schema: z.object({
+    name: z.string(),
+    description: optionalString,
+  }),
+});
+
+export const collections = { projects, clients };

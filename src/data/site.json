@@ -1,6 +1,6 @@
 {
   "name": "Kenza Regy",
-  "role": "Design graphique",
+  "role": "Designer graphique",
   "tagline": "Designer Graphique - Direction artistique",
   "about": "Graphiste et directrice artistique indépendante depuis 10 ans, j'accompagne entreprises et institutions dans leurs projets de création graphique et éditoriale. Identité visuelle, direction artistique, édition, illustration, supports de communication : j'allie créativité, polyvalence et maîtrise technique pour concevoir des créations cohérentes, singulières et soignées, de l'idée à la réalisation.\n\nVous recherchez une graphiste indépendante pour vous accompagner ponctuellement ou régulièrement dans vos projets de création ? Je serais ravie d'échanger avec vous.",
   "aboutImage": "/images/about.webp",
@@ -14,10 +14,5 @@
   ],
   "email": "kenzaregy@gmail.com",
   "phone": "+33 6 73 43 02 36",
-  "socials": [
-    {
-      "label": "Linkedin",
-      "url": "https://www.linkedin.com/in/kenza-regy-738184131/"
-    }
-  ]
+  "linkedIn": "https://www.linkedin.com/in/kenza-regy-738184131/"
 }
