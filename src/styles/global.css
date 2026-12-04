@@ -398,6 +398,16 @@ body.no-scroll {
   text-underline-offset: 3px;
 }
 
+.contact-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.contact-social svg {
+  flex-shrink: 0;
+}
+
 .about-content .button {
   margin-top: 2.5rem;
 }
