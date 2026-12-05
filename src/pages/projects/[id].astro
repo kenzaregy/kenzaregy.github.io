@@ -16,31 +16,51 @@ export async function getStaticPaths() {
 }
 
 const { project, prev, next } = Astro.props;
-const { title, description, client, cover, images, links } = project.data;
+const { title, description, client, banner, images, tags, links } = project.data;
 const { Content } = await render(project);
+const galleryCols = Math.min(images.length, 4);
+const galleryColsMd = Math.min(images.length, 3);
+const galleryColsSm = Math.min(images.length, 2);
 ---
 
 <Base title={title} description={description}>
+  <div slot="banner" class="project-banner">
+    <img src={url(banner)} alt={title} />
+  </div>
+
   <article class="project">
     <header class="project-header">
       <h1>{title}</h1>
       {description && <p class="lead">{description}</p>}
-      {client && <p class="meta">{client}</p>}
-      {links.length > 0 && (
-        <p class="links">
-          {links.map((item) => (
-            <a href={item.url} target="_blank" rel="noopener">{item.name}</a>
+      {client && (
+        <div class="project-client">
+          <span class="project-meta-label">Client</span>
+          <span class="project-client-name">{client}</span>
+        </div>
+      )}
+      {tags.length > 0 && (
+        <ul class="project-tags" aria-label="Tags">
+          {tags.map((tag) => (
+            <li class="project-tag">{tag}</li>
           ))}
-        </p>
+        </ul>
       )}
     </header>
-    {cover && <img class="cover" src={url(cover)} alt={title} />}
     {images.length > 0 && (
-      <div class="project-gallery">
+      <div
+        class="project-gallery"
+        data-count={images.length}
+        style={`--gallery-cols: ${galleryCols}; --gallery-cols-md: ${galleryColsMd}; --gallery-cols-sm: ${galleryColsSm};`}
+      >
         {images.map((item) => (
-          <figure>
+          <figure class="gallery-item">
             <img src={url(item.image)} alt={item.title ?? title} loading="lazy" />
-            {item.title && <figcaption>{item.title}</figcaption>}
+            {item.title && (
+              <>
+                <span class="gallery-overlay" aria-hidden="true"></span>
+                <figcaption class="gallery-title">{item.title}</figcaption>
+              </>
+            )}
           </figure>
         ))}
       </div>
@@ -48,6 +68,28 @@ const { Content } = await render(project);
     <div class="prose">
       <Content />
     </div>
+    {links.length > 0 && (
+      <section class="project-links" aria-label={links.length > 1 ? 'Liens' : 'Lien'}>
+        <h2 class="project-links-title">{links.length > 1 ? 'Liens' : 'Lien'}</h2>
+        <ul class="project-links-list">
+          {links.map((item) => (
+            <li>
+              <a class="project-link" href={item.url} target="_blank" rel="noopener">
+                <svg class="project-link-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                </svg>
+                <span>{item.name}</span>
+                <svg class="project-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
   </article>
 
   <nav class="pagination" aria-label="Projets">

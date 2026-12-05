@@ -33,6 +33,11 @@ content:
       - name: cover
         label: Image de couverture
         type: image
+        required: true
+      - name: banner
+        label: Image de bannière
+        type: image
+        required: true
       - name: images
         label: Images
         type: object

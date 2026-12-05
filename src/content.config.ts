@@ -14,7 +14,8 @@ const projects = defineCollection({
     title: z.string(),
     description: optionalString,
     client: optionalString,
-    cover: optionalString,
+    cover: z.string().min(1),
+    banner: z.string().min(1),
     images: z
       .array(
         z.object({
