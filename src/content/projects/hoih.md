@@ -5,6 +5,7 @@ description: "Refonte des logotypes, ainsi que du support de formation commun
   Indien et Afrique Australe), HISA (Afrique du Sud), I64 (France) et HIM,
   regroupées récemment sous le nom HOIH. "
 client: HOIH
+useClientAsTitle: true
 tags:
     - logo
     - international

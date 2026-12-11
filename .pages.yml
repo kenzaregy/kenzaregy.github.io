@@ -25,11 +25,16 @@ content:
       - name: client
         label: Client
         type: reference
+        required: true
         options:
           collection: clients
           value: "{fields.name}"
           label: "{fields.name}"
           search: name
+      - name: useClientAsTitle
+        label: Afficher le client comme titre
+        type: boolean
+        default: false
       - name: cover
         label: Image de couverture
         type: image

@@ -42,8 +42,10 @@ async function isPortraitImage(imagePath: string): Promise<boolean> {
 }
 
 const { project, prev, next } = Astro.props;
-const { title, description, client, banner, images, tags, links } = project.data;
+const { title, description, client, useClientAsTitle, banner, images, tags, links } = project.data;
 const { Content } = await render(project);
+const showClientAsTitle = Boolean(useClientAsTitle && client);
+const displayTitle = showClientAsTitle ? client! : title;
 
 const galleryItems: GalleryItem[] = await Promise.all(
   images.map(async (item, index) => ({
@@ -63,7 +65,7 @@ const galleryItems: GalleryItem[] = await Promise.all(
   <article class="project">
     <div class="project-intro">
       <header class="project-header">
-        <h1>{title}</h1>
+        <h1>{displayTitle}</h1>
         {description && <p class="lead">{description}</p>}
         {client && (
           <div class="project-client">
@@ -176,13 +178,13 @@ const galleryItems: GalleryItem[] = await Promise.all(
     {prev ? (
       <a class="prev" href={url(`/projects/${prev.id}/`)}>
         <span class="pagination-label">Précédent</span>
-        <span class="pagination-title">{prev.data.title}</span>
+        <span class="pagination-title">{prev.data.useClientAsTitle ? prev.data.client : prev.data.title}</span>
       </a>
     ) : <span></span>}
     {next ? (
       <a class="next" href={url(`/projects/${next.id}/`)}>
         <span class="pagination-label">Suivant</span>
-        <span class="pagination-title">{next.data.title}</span>
+        <span class="pagination-title">{next.data.useClientAsTitle ? next.data.client : next.data.title}</span>
       </a>
     ) : <span></span>}
   </nav>

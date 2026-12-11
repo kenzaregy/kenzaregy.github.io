@@ -3,6 +3,7 @@ title: Logotype
 description: "Création pour La Balagance, marque de bagagerie artisanale,
   fabrication française et cuir à tannage végétal."
 client: LA BALAGANCE
+useClientAsTitle: true
 tags:
     - logo
     - cuir

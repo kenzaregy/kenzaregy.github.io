@@ -13,7 +13,11 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string(),
     description: optionalString,
-    client: optionalString,
+    client: z.string().min(1),
+    useClientAsTitle: z
+      .boolean()
+      .nullish()
+      .transform((v) => v ?? false),
     cover: z.string().min(1),
     banner: z.string().min(1),
     images: z
