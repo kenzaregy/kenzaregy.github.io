@@ -71,6 +71,11 @@ const galleryItems: GalleryItem[] = await Promise.all(
             <span class="project-client-name">{client}</span>
           </div>
         )}
+      </header>
+      <div class="project-body">
+        <div class="prose">
+          <Content />
+        </div>
         {tags.length > 0 && (
           <ul class="project-tags" aria-label="Tags">
             {tags.map((tag) => (
@@ -78,9 +83,6 @@ const galleryItems: GalleryItem[] = await Promise.all(
             ))}
           </ul>
         )}
-      </header>
-      <div class="prose">
-        <Content />
       </div>
     </div>
     {galleryItems.length > 0 && (
