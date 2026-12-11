@@ -1,27 +1,32 @@
 ---
 title: Les mardis de l'espace
-description: Affiche et marque-page réalisés pour la saison 2022-2023 des Mardis
-  de l’Espace organisé par le CNES.
+description: >-
+  Affiche et marque-page réalisés pour la saison 2022-2023 des Mardis de
+  l’Espace organisé par le CNES.
 client: CNES
 cover: /images/mardi-espace/cover.jpg
 banner: /images/mardi-espace/banner.jpg
+images:
+  - image: /images/mockup-AFFICHE.jpg
+    title: Affiche
+  - image: /images/mockup-MP.jpg
+    title: Marque-page
+  - image: /images/SHOT-01.jpg
+    title: Détail n°1
+  - image: /images/SHOT-02.jpg
+    title: Détail n°2
+  - image: /images/SHOT-03.jpg
+    title: Détail n°3
 tags:
   - CNES
   - Livret
   - Espace
   - Affiche
   - Marque page
-draft: false
-images:
-    - image: /images/mardi-espace/Mardi-Espace-1.jpg
-      title: Mardi de l'espace 1
-    - image: /images/mardi-espace/Mardi-Espace-2.jpg
-      title: Mardi de l'espace 2
-    - image: /images/mardi-espace/Mardi-Espace-3.jpg
-      title: Mardi de l'espace 3
 links:
-    - name: "CNES: Mardis de l'espace 2022-2023"
-      url: https://cnes.fr/fr/mardis-de-lespace-2022-2023
+  - name: "CNES: Mardis de l'espace 2022-2023"
+    url: https://cnes.fr/fr/mardis-de-lespace-2022-2023
+draft: false
 ---
 Depuis 2011, tous les 3e mardis de chaque mois, le CNES, en partenariat avec l’association Bar des Sciences, organise les Mardis de l’espace, soirées ouvertes à tous de 19h30 à 21h30.
 
