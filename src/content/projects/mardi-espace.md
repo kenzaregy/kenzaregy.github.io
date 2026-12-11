@@ -4,19 +4,17 @@ description: >-
   Affiche et marque-page réalisés pour la saison 2022-2023 des Mardis de
   l’Espace organisé par le CNES.
 client: CNES
-cover: /images/mardi-espace/cover.jpg
-banner: /images/mardi-espace/banner.jpg
+cover: /images/Accueil-AFFICHE.jpg
+banner: /images/Accueil-AFFICHE.jpg
 images:
-  - image: /images/mockup-AFFICHE.jpg
+  - image: /images/Accueil-AFFICHE.jpg
     title: Affiche
-  - image: /images/mockup-MP.jpg
+  - image: /images/Gabarit-MarquePage-MDE.jpg
     title: Marque-page
-  - image: /images/SHOT-01.jpg
+  - image: /images/Gabarit-Detail1-MDE.jpg
     title: Détail n°1
-  - image: /images/SHOT-02.jpg
+  - image: /images/Gabarit-Detail2-MDE.jpg
     title: Détail n°2
-  - image: /images/SHOT-03.jpg
-    title: Détail n°3
 tags:
   - CNES
   - Livret
