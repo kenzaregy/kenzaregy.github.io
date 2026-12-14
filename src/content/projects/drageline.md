@@ -1,16 +1,16 @@
 ---
-title: Logotype
+title: Drageline
 description: >-
   Création du logo d’un artisan chocolatier, dans un style vintage et
   sophistiqué. 
 client: Drageline
 useClientAsTitle: true
-tags:
-    - logo
-    - chocolat
-    - vintage
 cover: /images/drageline/cover.jpg
 banner: /images/drageline/banner.jpg
+tags:
+  - logo
+  - chocolat
+  - vintage
 draft: false
 ---
 Reprise d’un symbole fort (la fève de cacao), qui puisse être utilisé comme un motif graphique, et identifié clairement comme image de la société. Ce symbole a été conçu sur le squelette d’une rosace, et présente trois fèves de cacao qui se déploient comme une fleur, afin de rappeler le côté organique/biologique, mais aussi délicat et savoureux des produits proposés par Drageline Chocolat.
