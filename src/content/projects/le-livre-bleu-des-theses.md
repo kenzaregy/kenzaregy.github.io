@@ -12,6 +12,7 @@ images:
   - image: /images/Livre Bleu des Thèses/Intro-LBT.jpg
   - image: /images/Livre Bleu des Thèses/Sommaire-LBT.jpg
   - image: /images/Livre Bleu des Thèses/Projet-LBT.jpg
+  - image: /images/Livre Bleu des Thèses/Livrets-LBT.jpg
 links:
   - name: Promotion 2018
     url: https://cnes.fr/sites/default/files/2024-06/livre-bleu-theses-2018.pdf
