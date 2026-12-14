@@ -1,8 +1,8 @@
 ---
 title: Les mardis de l'espace
-description: |-
-  Affiche et marque-page réalisés pour la saison 2022-2023 
-  des Mardis de l’Espace organisé par le CNES.
+description: >-
+  Affiche et marque-page réalisés pour la saison 2022-2023 des Mardis de
+  l’Espace organisé par le CNES.
 client: CNES
 useClientAsTitle: false
 cover: /images/mardi-espace/Accueil-AFFICHE.jpg
