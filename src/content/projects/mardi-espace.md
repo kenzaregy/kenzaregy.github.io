@@ -6,7 +6,7 @@ description: >-
 client: CNES
 useClientAsTitle: false
 cover: /images/mardi-espace/Accueil-AFFICHE.jpg
-banner: /images/mardi-espace/Affiche-Vue1.jpg
+banner: /images/mardi-espace/Affiche-Vue2.jpg
 images:
   - image: /images/mardi-espace/Accueil-AFFICHE.jpg
     title: Affiche
