@@ -1,14 +1,13 @@
 ---
 title: Logotype
-description: "Création pour La Balagance, marque de bagagerie artisanale,
-  fabrication française et cuir à tannage végétal."
+description: Logotype
 client: LA BALAGANCE
 useClientAsTitle: true
+cover: /images/balagance/Accueil-Balagance.jpg
+banner: /images/balagance/Accueil-Balagance.jpg
 tags:
-    - logo
-    - cuir
-cover: /images/balagance/cover.jpg
-banner: /images/balagance/banner.jpg
+  - logo
+  - cuir
 draft: false
 ---
-Création d’une variante du logo pour la création d’une boucle métallique (ceinture et fermoir).
+Création d’un logotype pour La Balagance, marque de bagagerie artisanale, fabrication française et cuir à tannage végétal. Création d’une variante du logo pour la fabrication d’une boucle métallique (ceinture et fermoir).
