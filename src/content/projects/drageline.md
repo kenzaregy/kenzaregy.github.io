@@ -5,8 +5,11 @@ description: >-
   sophistiqué. 
 client: Drageline
 useClientAsTitle: true
-cover: /images/drageline/cover.jpg
-banner: /images/drageline/banner.jpg
+cover: /images/drageline/Accueil-Drageline.jpg
+banner: /images/drageline/Bandeau-Drageline.jpg
+images:
+  - image: /images/drageline/Accueil-Drageline.jpg
+  - image: /images/drageline/Declinaisons-Drageline.jpg
 tags:
   - logo
   - chocolat
