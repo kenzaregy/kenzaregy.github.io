@@ -14,12 +14,11 @@ const projects = defineCollection({
     title: z.string(),
     description: optionalString,
     client: z.string().min(1),
-    useClientAsTitle: z
-      .boolean()
+    titleDisplay: z
+      .enum(['title', 'client-title', 'title-client', 'client'])
       .nullish()
-      .transform((v) => v ?? false),
+      .transform((v) => v ?? 'client-title'),
     cover: z.string().min(1),
-    banner: z.string().min(1),
     images: z
       .array(
         z.object({

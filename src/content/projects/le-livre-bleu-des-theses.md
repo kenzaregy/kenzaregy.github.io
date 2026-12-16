@@ -4,7 +4,7 @@ description: >-
   Édition et illustration des Livres Bleus des Thèses - Promotions 2018, 2019,
   2020 & 2021 (parues en 2023, 2024, 2025 & 2026) . 
 client: CNES
-useClientAsTitle: false
+titleDisplay: title-client
 cover: /images/Livre Bleu des Thèses/Accueil-LBT.jpg
 banner: /images/Livre Bleu des Thèses/Livrets-LBT.jpg
 images:

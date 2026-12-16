@@ -220,32 +220,8 @@ body.no-scroll {
 }
 
 /* Project page */
-body.has-banner .header {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 15;
-}
-
-.project-banner {
-  position: relative;
-  width: 100%;
-  height: 100vh;
-  height: 100svh;
-  overflow: hidden;
-  background: #e6e6e6;
-}
-
-.project-banner img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
 .project {
-  padding-top: 3vw;
+  padding-top: 0;
 }
 
 .project-intro {

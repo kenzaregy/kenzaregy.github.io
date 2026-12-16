@@ -2,7 +2,7 @@
 title: Logotype
 description: Logotype
 client: LA BALAGANCE
-useClientAsTitle: true
+titleDisplay: client
 cover: /images/balagance/Accueil-Balagance.jpg
 banner: /images/balagance/Accueil-Balagance.jpg
 tags:

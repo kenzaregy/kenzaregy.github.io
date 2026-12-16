@@ -24,7 +24,6 @@ const nav = [
   { href: url('/about/'), label: 'Contact', active: current.startsWith(aboutPath) },
 ];
 // if (site.email) nav.push({ href: `mailto:${site.email}`, label: 'Contact', active: false });
-const hasBanner = Astro.slots.has('banner');
 ---
 
 <!doctype html>
@@ -43,7 +42,7 @@ const hasBanner = Astro.slots.has('banner');
     {description && <meta property="og:description" content={description} />}
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   </head>
-  <body class:list={[{ 'has-banner': hasBanner }]}>
+  <body>
     <header class="container header">
       <a class="brand" href={url('/')}>{site.name}</a>
       <nav class="site-nav" id="site-nav">
@@ -64,8 +63,6 @@ const hasBanner = Astro.slots.has('banner');
         <span></span>
       </button>
     </header>
-
-    <slot name="banner" />
 
     <main class="container">
       <slot />

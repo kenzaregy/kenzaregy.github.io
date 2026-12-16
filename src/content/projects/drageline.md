@@ -4,7 +4,7 @@ description: >-
   Création du logo d’un artisan chocolatier, dans un style vintage et
   sophistiqué. 
 client: Drageline
-useClientAsTitle: false
+titleDisplay: client
 cover: /images/drageline/Accueil-Drageline.jpg
 banner: /images/drageline/Bandeau-Drageline.jpg
 images:

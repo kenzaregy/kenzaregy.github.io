@@ -31,16 +31,18 @@ content:
           value: "{fields.name}"
           label: "{fields.name}"
           search: name
-      - name: useClientAsTitle
-        label: Afficher le client comme titre
-        type: boolean
-        default: false
+      - name: titleDisplay
+        label: Affichage du titre
+        type: select
+        default: client-title
+        options:
+          values:
+            - { value: title, label: Titre }
+            - { value: client-title, label: "Client | Titre" }
+            - { value: title-client, label: "Titre | Client" }
+            - { value: client, label: Client }
       - name: cover
         label: Image de couverture
-        type: image
-        required: true
-      - name: banner
-        label: Image de bannière
         type: image
         required: true
       - name: images

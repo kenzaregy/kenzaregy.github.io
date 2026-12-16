@@ -2,7 +2,7 @@
 import path from 'node:path';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { getProjects, url } from '../../lib/url';
+import { formatProjectTitle, getProjects, url } from '../../lib/url';
 
 export async function getStaticPaths() {
   const projects = await getProjects();
@@ -42,10 +42,9 @@ async function isPortraitImage(imagePath: string): Promise<boolean> {
 }
 
 const { project, prev, next } = Astro.props;
-const { title, description, client, useClientAsTitle, banner, images, tags, links } = project.data;
+const { title, description, client, images, tags, links } = project.data;
 const { Content } = await render(project);
-const showClientAsTitle = Boolean(useClientAsTitle && client);
-const displayTitle = showClientAsTitle ? client! : title;
+const displayTitle = formatProjectTitle(project.data);
 
 const galleryItems: GalleryItem[] = await Promise.all(
   images.map(async (item, index) => ({
@@ -58,10 +57,6 @@ const galleryItems: GalleryItem[] = await Promise.all(
 ---
 
 <Base title={title} description={description}>
-  <div slot="banner" class="project-banner">
-    <img src={url(banner)} alt={title} />
-  </div>
-
   <article class="project">
     <div class="project-intro">
       <header class="project-header">
@@ -178,13 +173,13 @@ const galleryItems: GalleryItem[] = await Promise.all(
     {prev ? (
       <a class="prev" href={url(`/projects/${prev.id}/`)}>
         <span class="pagination-label">Précédent</span>
-        <span class="pagination-title">{prev.data.useClientAsTitle ? prev.data.client : prev.data.title}</span>
+        <span class="pagination-title">{formatProjectTitle(prev.data)}</span>
       </a>
     ) : <span></span>}
     {next ? (
       <a class="next" href={url(`/projects/${next.id}/`)}>
         <span class="pagination-label">Suivant</span>
-        <span class="pagination-title">{next.data.useClientAsTitle ? next.data.client : next.data.title}</span>
+        <span class="pagination-title">{formatProjectTitle(next.data)}</span>
       </a>
     ) : <span></span>}
   </nav>
