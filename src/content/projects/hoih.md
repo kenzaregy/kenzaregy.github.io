@@ -7,7 +7,9 @@ description: >-
   HIM, regroupées récemment sous le nom HOIH. 
 client: HOIH
 titleDisplay: client
-cover: /images/hoih/cover.jpg
+cover: /images/hoih/HOIH-Accueil.jpg
+images:
+  - image: /images/hoih/HOIH-Accueil.jpg
 tags:
   - logo
   - international
