@@ -1,7 +1,7 @@
 ---
 title: La Balagance
 description: Identité visuelle
-client: LA BALAGANCE
+client: La Balagance
 titleDisplay: client
 cover: /images/balagance/Accueil-Balagance.jpg
 images:
