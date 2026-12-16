@@ -1,21 +1,23 @@
 ---
-title: Drageline
+title: Drageline Chocolat
 description: >-
   Création du logo d’un artisan chocolatier, dans un style vintage et
   sophistiqué. 
 client: Drageline
 titleDisplay: client
 cover: /images/drageline/Accueil-Drageline.jpg
-banner: /images/drageline/Bandeau-Drageline.jpg
 images:
   - image: /images/drageline/Accueil-Drageline.jpg
   - image: /images/drageline/Declinaisons-Drageline.jpg
+  - image: /images/drageline/Bandeau-Drageline.jpg
 tags:
-  - logo
+  - identité visuelle
   - chocolat
   - vintage
 draft: false
 ---
-Reprise d’un symbole fort (la fève de cacao), qui puisse être utilisé comme un motif graphique, et identifié clairement comme image de la société. Ce symbole a été conçu sur le squelette d’une rosace, et présente trois fèves de cacao qui se déploient comme une fleur, afin de rappeler le côté organique/biologique, mais aussi délicat et savoureux des produits proposés par Drageline Chocolat.
+Le logo de **Drageline Chocolat** s'articule autour d'un symbole emblématique de son univers : la fève de cacao. Pensé comme un véritable signe identitaire, ce motif a également vocation à être décliné comme un élément graphique à part entière.
 
-Ces propositions s’inspirent du style Art Nouveau de la fin du XIX°s (esthétique des lignes courbes, ornements naturels). En son centre, nous retrouvons les initiales D&amp;C dessinées de façon très minimaliste, afin de contraster avec un habillage plus foisonnant.
+Construit sur la structure d'une rosace, le symbole met en scène trois fèves de cacao qui s'épanouissent dans une composition évoquant la forme d'une fleur. Cette organisation organique fait écho à la nature des matières premières, tout en suggérant la délicatesse, la finesse et la gourmandise propres à l'univers du chocolat.
+
+L'ensemble puise son inspiration dans l'esthétique Art Nouveau de la fin du XIXe siècle, dont il reprend les lignes courbes, les formes végétales et le goût pour les ornements naturels. Au cœur de cette composition, les initiales **D&amp;C** sont dessinées dans un esprit volontairement minimaliste. Leur sobriété vient ainsi créer un contraste avec la richesse ornementale du symbole, tout en apportant équilibre et lisibilité à l'ensemble.
