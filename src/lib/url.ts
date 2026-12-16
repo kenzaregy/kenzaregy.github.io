@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import site from '../data/site.json';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -9,10 +10,30 @@ export function url(path = '/'): string {
   return `${base}/${path.replace(/^\//, '')}`;
 }
 
-/** Published projects, sorted by title. */
+function normalizeProjectId(ref: string): string {
+  return ref
+    .trim()
+    .replace(/\\/g, '/')
+    .replace(/^.*\//, '')
+    .replace(/\.md$/i, '');
+}
+
+/** Published projects, ordered by site.projectOrder then alphabetically by title. */
 export async function getProjects() {
   const projects = await getCollection('projects', ({ data }) => !data.draft);
-  return projects.sort((a, b) => a.data.title.localeCompare(b.data.title, 'fr'));
+  const orderList: string[] = Array.isArray(site.projectOrder) ? site.projectOrder : [];
+  const rank = new Map<string, number>();
+  orderList.forEach((ref, idx) => {
+    const id = normalizeProjectId(ref);
+    if (id && !rank.has(id)) rank.set(id, idx);
+  });
+
+  return projects.sort((a, b) => {
+    const ra = rank.get(a.id) ?? Number.MAX_SAFE_INTEGER;
+    const rb = rank.get(b.id) ?? Number.MAX_SAFE_INTEGER;
+    if (ra !== rb) return ra - rb;
+    return a.data.title.localeCompare(b.data.title, 'fr');
+  });
 }
 
 export type TitleDisplay = 'title' | 'client-title' | 'title-client' | 'client';

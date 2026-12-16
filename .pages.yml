@@ -141,3 +141,13 @@ content:
       - name: linkedIn
         label: LinkedIn
         type: string
+      - name: projectOrder
+        label: Ordre des projets (page d'accueil)
+        description: Glissez-déposez pour réorganiser l'ordre d'affichage. Les nouveaux projets non listés apparaîtront automatiquement à la fin.
+        type: reference
+        list: true
+        options:
+          collection: projects
+          value: "{path}"
+          label: "{fields.client} | {fields.title}"
+          search: title,client

@@ -15,5 +15,12 @@
   ],
   "email": "kenzaregy@gmail.com",
   "phone": "+33 6 73 43 02 36",
-  "linkedIn": "https://www.linkedin.com/in/kenza-regy-738184131/"
+  "linkedIn": "https://www.linkedin.com/in/kenza-regy-738184131/",
+  "projectOrder": [
+    "src/content/projects/drageline.md",
+    "src/content/projects/le-livre-bleu-des-theses.md",
+    "src/content/projects/mardi-espace.md",
+    "src/content/projects/balagance.md",
+    "src/content/projects/hoih.md"
+  ]
 }
